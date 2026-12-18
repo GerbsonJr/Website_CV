@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 40px;
+}
+
+#new {
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+#ft_list {
+    margin-top: 20px;
+}
+
+.todo {
+    background-color: lightblue;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 400px;
+    cursor: pointer;
+}

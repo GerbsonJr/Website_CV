@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio conjunto de dois estudantes e futuros profissionais de tecnologia.">
+  <title>RUSH — Our Portfolio</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <div id="scroll-progress"></div>
+  <button id="back-to-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">rush<span>/</span>42</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#homeNav" aria-controls="homeNav" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="homeNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#team">Our team</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="spotlight"></div>
+      <div class="badge-spin" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="circle-path" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circle-path" textLength="478" lengthAdjust="spacing">42 LISBOA • PORTFÓLIOS • RUSH • 2026 •</textPath></text>
+        </svg>
+        <span class="badge-core">42</span>
+      </div>
+      <div class="container">
+        <p class="eyebrow">42 LISBOA <span class="hero-separator">/</span> PORTFÓLIOS</p>
+        <h1 class="hero-title">
+          <span class="word">Aprender.</span>
+          <span class="word">Construir.</span>
+          <span class="word">Evoluir.</span>
+        </h1>
+        <p class="hero-copy">Do primeiro algoritmo a projetos completos: este é o espaço onde apresentamos o nosso percurso na programação, o que já construímos e o que queremos desenvolver a seguir.</p>
+        <a class="btn-accent" href="#team">Conhece a equipa <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><span class="num" data-count="2">0</span><span class="lbl">estudantes</span></div>
+        <div class="stat"><span class="num" data-count="10">0</span><span class="lbl">tecnologias em comum</span></div>
+        <div class="stat"><span class="num" data-count="5">0</span><span class="lbl">projetos em destaque</span></div>
+        <div class="stat no-plus"><span class="num" data-count="1">0</span><span class="lbl">escola · 42 Lisboa</span></div>
+      </div>
+    </section>
+
+    <section class="section-pad team-section" id="team">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">DUAS PESSOAS · PERCURSOS DIFERENTES</p>
+          <h2>Conhece a nossa equipa<span class="brand-dot">.</span></h2>
+          <p>Passa o rato por cima de cada perfil e explora os nossos currículos, competências e interesses.</p>
+        </div>
+
+        <div class="duo">
+          <article class="duo-panel reveal">
+            <span class="duo-num" aria-hidden="true">01</span>
+            <div class="round">
+              <div class="photo"><img class="brighten" src="images/gerbson.webp" alt="Fotografia de Gerbson Junior" style="--z:1.7; --tx:30%; --ty:17%"></div>
+              <span class="ring"></span>
+            </div>
+            <p class="card-kicker">STUDENT DEVELOPER</p>
+            <h3>Gerbson Junior</h3>
+            <p>Estudante da 42 Lisboa, interessado em desenvolvimento de software e novas tecnologias.</p>
+            <div class="panel-more"><div class="tag-list"><span>Codexion</span><span>Fly-in</span><span>Call Me Maybe</span></div></div>
+            <a class="btn-ghost stretched-link" href="member1.html">Ver currículo <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="duo-panel reveal" style="--d:.12s">
+            <span class="duo-num" aria-hidden="true">02</span>
+            <div class="round">
+              <div class="photo"><img src="images/danilo.webp" alt="Fotografia de Danilo Osorio Nunes Ferreira" style="--z:1.3; --tx:0%; --ty:15%"></div>
+              <span class="ring"></span>
+            </div>
+            <p class="card-kicker">SOFTWARE DEVELOPER STUDENT</p>
+            <h3>Danilo Osorio Nunes Ferreira</h3>
+            <p>Estudante da 42 Lisboa, com projetos em RAG, Codexion e Pac-Man.</p>
+            <div class="panel-more"><div class="tag-list"><span>RAG</span><span>Codexion</span><span>Pac-Man</span></div></div>
+            <a class="btn-ghost stretched-link" href="member2.html">Ver currículo <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="Tecnologias em comum">
+      <p class="marquee-title">STACK PARTILHADA</p>
+      <div class="marquee" aria-hidden="true">
+        <span>C</span><span>Python</span><span>HTML</span><span>CSS</span><span>Linux</span><span>Shell</span><span>Git</span><span>JavaScript</span><span>Docker</span><span>SQL</span>
+        <span>C</span><span>Python</span><span>HTML</span><span>CSS</span><span>Linux</span><span>Shell</span><span>Git</span><span>JavaScript</span><span>Docker</span><span>SQL</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>© 2026 · Portfólios pessoais</span><span>42 Lisboa</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif
+}
+.menu {
+    position: relative;
+    display: inline-block;
+}
+.menu-button {
+    background-color: gray;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+.dropdown a {
+    display: block;
+    padding: 12px;
+    color: black;
+    text-decoration: none;
+}
+.dropdown a:hover {
+    background-color: rgb(0, 170, 255);
+}
+.menu:hover .dropdown {
+    display: block;
+}
+.menu:hover .menu-button {
+    background-color: #8e8e8e;
+}

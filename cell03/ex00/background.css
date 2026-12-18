@@ -1,0 +1,12 @@
+body {
+    background-color: white;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    margin: 0;
+}
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
